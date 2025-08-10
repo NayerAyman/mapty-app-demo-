@@ -1,0 +1,11 @@
+{
+  "name": "mapty_app",
+  "version": "1.0.0",
+  "description": "helping you make easy worouts with a big map and markups",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nayer ayman",
+  "license": "ISC"
+}
